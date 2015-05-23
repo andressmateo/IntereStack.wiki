@@ -5,7 +5,7 @@ entregando la información deseada en un tiempo deseado.
 ### Usabilidad
 La aplicación esta dirigida al público en general por lo que su funcionamiento debe ser intuitivo,fácil, y con una curva de 
 aprendizaje casi nula
-_	Sub Atributos de calidad _
+       _Atributos de calidad_   
 	**Utilidad:** Cada función del sistema debe ser util para el usuario,de lo contrario el usuario puede confundirse y pensar que la acción que desempeña alguna opción es otra y no la función para la cual fue creada
 ### Reusabilidad
 En el grupo de trabajo se ha pensado en desarrollar sistemas que utilizarían funciones identicas o similares
