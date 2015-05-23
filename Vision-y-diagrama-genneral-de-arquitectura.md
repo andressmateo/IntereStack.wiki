@@ -4,7 +4,7 @@
 
 **Catálogo de Elementos**
 
-* Todas las relaciones implican uso (\<\<use\>\>).
+* Todas las relaciones implican uso (\<\<_use_\>\>).
 
 * **Cliente:** Dispositivo desde  el cual ingresa el usuario (Browser/Aplicación móvil).
 
