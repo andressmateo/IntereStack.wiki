@@ -6,4 +6,4 @@
 
 **Vista Componentes y Conectores**
 
-![IntereStack_C&C](http://i.imgur.com/rwG8pVf.png)
+![IntereStack_C&C](http://i.imgur.com/xr6YzvZ.png)
