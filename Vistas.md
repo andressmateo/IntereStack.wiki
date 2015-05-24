@@ -1,4 +1,4 @@
-**Vista de Módulos**
+# **Vista de Módulos**
 
 ![Vista Módulo IntereStack](http://i.imgur.com/mUH9vxJ.png)
 
@@ -15,6 +15,6 @@
     * **Datos:** Recibe las solicitudes del modelo y las ejecuta en la Bd, devolviendo al modelo el resultado de la consulta o la confirmación de éxito de una actualización.
     * **IntereStack_BD:** Única base de datos del sistema.
  
-**Vista Componentes y Conectores**
+# **Vista Componentes y Conectores**
 
 ![IntereStack_C&C](http://i.imgur.com/xr6YzvZ.png)
