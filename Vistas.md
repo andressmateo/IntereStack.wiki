@@ -20,3 +20,12 @@
 # **Vista Componentes y Conectores**
 
 ![IntereStack_C&C](http://i.imgur.com/xr6YzvZ.png)
+
+## **Catálogo de Elementos**
+
+* **Cliente:** Dispositivo desde el cual ingresa el usuario (Browser/Aplicación móvil), envía información al módulo recepción utilizando REST.
+* **Módulo Recepción:** Recibe la información que envía el cliente a través de REST; esta comunicación es sincrónica ya que este le retorna al cliente la confirmación de que la informació fue recibida o no correctamente.  
+
+# Vista de Despliegue
+
+![](http://i.imgur.com/tV3MjpU.png)
