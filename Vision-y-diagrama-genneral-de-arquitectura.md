@@ -1,6 +1,6 @@
 **IntereStack - Arquitectura**
 
-![InterestackArch](http://i.imgur.com/QPgpB0K.png)
+![InterestackArch](http://i.imgur.com/wvlvENe.png)
 
 **Catálogo de Elementos**
 
