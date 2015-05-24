@@ -2,6 +2,8 @@
 
 ![Vista Módulo IntereStack](http://i.imgur.com/mUH9vxJ.png)
 
+## **Catálogo de  Elementos**
+
 * **Capa Presentación:** Contiene el controlador y las vistas que son mostradas al usuario.
     * **Controlador:** Recibe las acciones del usuario y las envía al modelo utilizando REST.
     * **Vista:** Contiene la información que se mostrará al usuario dependiendo de las instrucciones del controlador.
