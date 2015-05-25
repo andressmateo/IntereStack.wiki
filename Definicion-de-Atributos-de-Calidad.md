@@ -13,6 +13,6 @@ a IntereStack, por eso poder usar estas caracterisiticas cómunes en otros siste
 ### Integrabilidad
 Los diferenntes componentes del sistema como se planean ser reutilizados, se busca que tambien sean independientes
 de los otros componentes del sistema, además esto asegura que si un componente presenta fallas, no afecte a todo el sistema
-
+## Cualidades del modelo de negocio
 ### Marketability (Comerciabilidad)
 El sistema debe ser de mejor uso y  mayor rendimiento frente a la competencia en el mercado
