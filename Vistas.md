@@ -8,13 +8,13 @@
     * **Controlador:** Recibe las acciones del usuario y las envía al modelo utilizando REST.
     * **Vista:** Contiene la información que se mostrará al usuario dependiendo de las instrucciones del controlador.
 
-* **Capa Negocio:** Contiene las reglas de negocio y los elementos necesarios para cominucarse con la Bd y enviar información al cliente
-    * **Modelo:** Recibe la información del controlador y la procesa teniendo en cuenta las reglas de negocio. Tiene permitido usar la capa _Datos_ y, de ser necesario consulta y/o actualiza la Bd mediante esta, para después enviar información al cliente a través de _Updater_.
-    * **ReglasNegocio:** Contiene todas las reglas de negocio que deben ser tenidas en cuenta antes de realizar cualquier mofificación a la Bd.
-    * **Updater:** Envía información al cliente que la ha solicitado y actualiza la información de todos los usuarios en caso de que la Bd haya sido modificada.
+* **Capa Negocio:** Contiene las reglas de negocio y los elementos necesarios para cominucarse con la BD y enviar información al cliente
+    * **Modelo:** Recibe la información del controlador y la procesa teniendo en cuenta las reglas de negocio. Tiene permitido usar la capa _Datos_ y, de ser necesario consulta y/o actualiza la BD mediante esta, para después enviar información al cliente a través de _Updater_.
+    * **ReglasNegocio:** Contiene todas las reglas de negocio que deben ser tenidas en cuenta antes de realizar cualquier mofificación a la BD.
+    * **Updater:** Envía información al cliente que la ha solicitado y actualiza la información de todos los usuarios en caso de que la BD haya sido modificada.
 
 * **Capa Datos:**
-    * **Datos:** Recibe las solicitudes del modelo y las ejecuta en la Bd, devolviendo al modelo el resultado de la consulta o la confirmación de éxito de una actualización.
+    * **Datos:** Recibe las solicitudes del modelo y las ejecuta en la BD, devolviendo al modelo el resultado de la consulta o la confirmación de éxito de una actualización.
     * **IntereStack_BD:** Única base de datos del sistema.
  
 # **Vista Componentes y Conectores**
