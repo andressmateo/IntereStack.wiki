@@ -11,7 +11,7 @@ aprendizaje casi nula.
 En el grupo de trabajo se ha pensado en desarrollar sistemas que utilizarían funciones identicas o similares
 a IntereStack, por eso poder usar estas caracterisiticas cómunes en otros sistemas es un requisito
 ### Integrabilidad
-Los diferenntes componentes del sistema como se planean ser reutilizados, se busca que tambien sean independientes
+Los diferentes componentes del sistema como se planean ser reutilizados, se busca que tambien sean independientes
 de los otros componentes del sistema, además esto asegura que si un componente presenta fallas, no afecte a todo el sistema
 ## Cualidades del modelo de negocio
 ### Marketability (Comerciabilidad)
