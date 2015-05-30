@@ -1,3 +1,3 @@
-* *Contenidos*
+**Contenidos**
 
 * Definición del problema
