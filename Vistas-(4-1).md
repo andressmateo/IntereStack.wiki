@@ -2,7 +2,7 @@
 
 ![InterestackArch](http://i.imgur.com/wvlvENe.png)
 
-**Catálogo de Elementos**
+### Catálogo de Elementos
 
 * Todas las relaciones implican uso (\<\<_use_\>\>).
 
@@ -15,6 +15,11 @@
 * **Módulo Actualización:** Cuando ocurre un cambio en la base de datos o el cliente solicita información, este envía la información obtenida desde la base de datos (por el módulo de recepción) al cliente.
 
 * **Base Datos IntereStack:** Base de datos del sistema, sólo accesible a través del Módulo Datos.
+
+
+### Justificación
+
+...
 
 # Vista de componentes lógicos
 ![Vista Módulo IntereStack](http://i.imgur.com/mUH9vxJ.png)
