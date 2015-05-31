@@ -7,9 +7,7 @@
 * [**Contexto**](https://github.com/andressmateo/IntereStack/wiki/Contexto)
    * [**Patrón general**](https://github.com/andressmateo/IntereStack/wiki/Contexto#patr%C3%B3n-general)
    * [**Tipo de aplicación**](https://github.com/andressmateo/IntereStack/wiki/Contexto#tipo-de-aplicaci%C3%B3n)
-
 * [**Decisiones (Tácticas)**](https://github.com/andressmateo/IntereStack/wiki/Decisiones-%28T%C3%A1cticas%29)
-
 * [**Vistas**](https://github.com/andressmateo/IntereStack/wiki/Vistas-%284-1%29)
    * [**Vista general del sistema**](https://github.com/andressmateo/IntereStack/wiki/Vistas-%284-1%29#vista-general-del-sistema)
    * [**Vista de componentes lógicos**](https://github.com/andressmateo/IntereStack/wiki/Vistas-%284-1%29#vista-de-componentes-l%C3%B3gicos)
