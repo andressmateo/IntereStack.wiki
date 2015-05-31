@@ -48,6 +48,8 @@
      Explicación
 
 # Vista de implementación
+![IntereStack](http://i.imgur.com/qTgSYa8.png)
+
 ##Diagrama Componentes y Conectores
 ![IntereStack_C&C](http://i.imgur.com/xr6YzvZ.png)
 
@@ -55,8 +57,3 @@
 
 * **Cliente:** Dispositivo desde el cual ingresa el usuario (Browser/Aplicación móvil), envía información al módulo recepción utilizando REST.
 * **Módulo Recepción:** Recibe la información que envía el cliente a través de REST; esta comunicación es sincrónica ya que este le retorna al cliente la confirmación de que la informació fue recibida o no correctamente.  
-
-
-
-
-Componentes físicos (war, jar, apk, etc) --> Explicación
