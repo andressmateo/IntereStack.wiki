@@ -1,6 +1,7 @@
 # Vista general del sistema
 
 # Vista de componentes lógicos
+![Vista Módulo IntereStack](http://i.imgur.com/mUH9vxJ.png)
 
 # Vista de interacción
 
