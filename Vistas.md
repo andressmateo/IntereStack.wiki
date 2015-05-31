@@ -51,9 +51,12 @@
 ![IntereStack](http://i.imgur.com/qTgSYa8.png)
 
 ##Diagrama Componentes y Conectores
-![IntereStack_C&C](http://i.imgur.com/xr6YzvZ.png)
+![IntereStack_C&C](http://i.imgur.com/MVSCNHI.png)
 
 ### **Catálogo de Elementos**
 
-* **Cliente:** Dispositivo desde el cual ingresa el usuario (Browser/Aplicación móvil), envía información al módulo recepción utilizando REST.
-* **Módulo Recepción:** Recibe la información que envía el cliente a través de REST; esta comunicación es sincrónica ya que este le retorna al cliente la confirmación de que la informació fue recibida o no correctamente.  
+* **Cliente:** Dispositivo desde el cual ingresa el usuario (Browser/Aplicación móvil), envía información al módulo recepción utilizando REST. Recibe información desde el _Módulo Actualización_ que muestra al usuario como resultado de una operación en la _Base Datos IntereStack_.  
+* **Módulo Recepción:** Recibe la información que envía el cliente a través de REST; esta comunicación es sincrónica ya que este le retorna al cliente la confirmación de que la informació fue recibida o no correctamente. Después de enviar la información al _Módulo de Datos_ para que este realice la operación indicada (consulta, actualización, etc) envía la respuesta entregada por este al _Módulo Actualización_.   
+* **Módulo Actualización:** Recibe información desde el _Módulo de Recepción_, la empaqueta y la envía de manera asíncrónica al cliente.
+* **Módulo Datos:** Posee todos las funcioneces necesarias para administrar la BD.
+* **Base Datos IntereStack:** Única base de datos del sistema.
