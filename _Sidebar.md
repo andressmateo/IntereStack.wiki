@@ -15,6 +15,6 @@
 
 * [**Vistas**](https://github.com/andressmateo/IntereStack/wiki/Vistas)
    * [**Vista general del sistema**](https://github.com/andressmateo/IntereStack/wiki/Vistas-%284-1%29#vista-general-del-sistema)
-   * [**Vista de componentes lógicos**](https://github.com/andressmateo/IntereStack/wiki/Vistas-%284-1%29#vista-de-componentes-l%C3%B3gicos)
+   * [**Vista de componentes lógicos**](https://github.com/andressmateo/IntereStack/wiki/Vistas#vista-de-componentes-l%C3%B3gicos)
    * [**Vista de interacción**](https://github.com/andressmateo/IntereStack/wiki/Vistas-%284-1%29#vista-de-interacci%C3%B3n)
    * [**Vista de implementación**](https://github.com/andressmateo/IntereStack/wiki/Vistas#vista-de-implementaci%C3%B3n) 
