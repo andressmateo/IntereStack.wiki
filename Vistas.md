@@ -23,7 +23,7 @@
 
 # Vista de componentes lógicos
 ![Vista Módulo IntereStack](http://i.imgur.com/mUH9vxJ.png)
-[Diagrama de Interacción (Click aquí para ver más grande)](http://i.imgur.com/Og196ud.png?1)
+
 ### **Catálogo de  Elementos**
 
 * **Capa Presentación:** Contiene el controlador y las vistas que son mostradas al usuario.
@@ -44,7 +44,7 @@
 
 * **Diagrama de secuencia 1**
   ![](http://i.imgur.com/Og196ud.png)
-
+  [Diagrama de Interacción (Click aquí para ver más grande)](http://i.imgur.com/Og196ud.png?1)
 * **Diagrama de secuencia 2**
      Explicación
 
