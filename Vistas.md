@@ -43,8 +43,8 @@
 # Vista de interacción
 
 * **Diagrama de secuencia 1**
-  ![](http://i.imgur.com/Og196ud.png)
-  [Diagrama de Interacción (Click aquí para ver más grande)](http://i.imgur.com/Og196ud.png?1)
+  ![Inicio de Sesión](http://i.imgur.com/Og196ud.png)
+  [(Click aquí para ver más grande)](http://i.imgur.com/Og196ud.png?1)
 * **Diagrama de secuencia 2**
      Explicación
 
