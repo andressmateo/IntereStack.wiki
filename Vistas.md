@@ -47,6 +47,7 @@
   [(Click aquí para ver más grande)](http://i.imgur.com/Og196ud.png?1)
 * **Diagrama de secuencia 2**
      ![](http://i.imgur.com/6mInqKl.png?1)
+  [(Click aquí para ver más grande)](http://i.imgur.com/6mInqKl.png?1)
 
 # Vista de implementación
 ![IntereStack](http://i.imgur.com/qTgSYa8.png)
