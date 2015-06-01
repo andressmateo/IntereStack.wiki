@@ -42,7 +42,7 @@
 # Vista de interacción
 
 * **Diagrama de secuencia 1**
-  ![](https://www.dropbox.com/s/3zpfjcn8xag9ktp/LoginIntereStack.png)
+  ![](http://i.imgur.com/Og196ud.png)
 
 * **Diagrama de secuencia 2**
      Explicación
