@@ -43,8 +43,8 @@
 # Vista de interacción
 
 * **Diagrama de secuencia 1**
-  ![Inicio de Sesión](http://i.imgur.com/fwe3ORg.png)
-  [(Click aquí para ver más grande)](http://i.imgur.com/fwe3ORg.png)
+  ![Inicio de Sesión](http://i.imgur.com/wlbc0Lp.png)
+  [(Click aquí para ver más grande)](http://i.imgur.com/wlbc0Lp.png)
 * **Diagrama de secuencia 2**
      ![](http://i.imgur.com/6mInqKl.png?1)
   [(Click aquí para ver más grande)](http://i.imgur.com/6mInqKl.png?1)
