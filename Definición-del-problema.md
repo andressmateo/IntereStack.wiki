@@ -23,5 +23,3 @@ de los otros componentes del sistema, además esto asegura que si un componente 
 ## Cualidades del modelo de negocio
 ### Marketability (Comerciabilidad)
 El sistema debe ser de mejor uso y  mayor rendimiento frente a la competencia en el mercado
-
-     (2) arq. sign. --> Justificación
