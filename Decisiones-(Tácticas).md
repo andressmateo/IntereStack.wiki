@@ -1,8 +1,3 @@
-## Decisión 
-Esta es la decisión.
-
-* **Justificación:** (gráfico opcional) 
-
 ##  1. Separar la interfaz de usuario
 **Decisión:**
 A lo largo del desarrollo de la aplicacion se pueden presentar cambios en la interfaz de usuario, mantener el código por separado facilitara la localización de errores.Se usara el patron MVC para controlar este apartado.
