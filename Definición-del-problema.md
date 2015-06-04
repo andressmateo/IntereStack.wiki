@@ -9,7 +9,7 @@ Existe la necesidad de un sistema donde los usuarios puedan crear grupos (públi
 ### Performance (Desempeño)
 El sistema en general debe tener un desempeño optimo para que el usuario no se sienta frustrado en usarlo,
 entregando la información deseada en un tiempo deseado.
-### Usabilidad
+### Simplicidad
 La aplicación esta dirigida al público en general por lo que su funcionamiento debe ser intuitivo,fácil, y con una curva de 
 aprendizaje casi nula.
 
@@ -23,3 +23,6 @@ de los otros componentes del sistema, además esto asegura que si un componente 
 ## Cualidades del modelo de negocio
 ### Marketability (Comerciabilidad)
 El sistema debe ser de mejor uso y  mayor rendimiento frente a la competencia en el mercado
+## Cualidades del diseño
+### Integridad Conceptual
+El sistema fue diseñado con base en patrones de diseño escogidos despues de un analisis previo, esto permite coherencia y cohesión entre todos los componentes de este.
