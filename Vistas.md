@@ -60,9 +60,6 @@ de IntereStack ® donde el usuario Interactua con la capa de presentación de la
 ![IntereStack](http://i.imgur.com/qTgSYa8.png)
      En el diagrama se muestra _\<\<HTML View\>\>_ como único componente del _\<\<device\>\>_ lo cual induce a pensar que el _\<\<device\>\>_ es obligatoriamente un navegador, pero al ser una aplicación híbrida (ver [Tipo de Aplicación](https://github.com/andressmateo/IntereStack/wiki/Contexto#tipo-de-aplicaci%C3%B3n) ) la que corre en este _\<\<device\>\>_, este _\<\<HTML View\>\>_ representa la app empaquetada para ese dispositivo en especial (apk,ipa, etc). 
 
-### **Guía de variabilidad**
-
-
 ##Diagrama Componentes y Conectores
 ![IntereStack_C&C](http://i.imgur.com/MVSCNHI.png)
 
