@@ -4,7 +4,7 @@ Existe la necesidad de un sistema donde los usuarios puedan crear grupos (públi
 
 # Escenarios
 
-# Requisitos funcionales
+# Atributos de calidad
 ##Cualidades de tiempo de ejecución
 ### Performance (Desempeño)
 El sistema en general debe tener un desempeño optimo para que el usuario no se sienta frustrado en usarlo,
