@@ -8,3 +8,6 @@ Reglas de Negocio
 Se uso el Modelo Vista Controlador para la parte de la presentación en la aplicación.
 
 # Tipo de aplicación
+
+###Aplicación Hibrida
+Se escogio una aplicación hibrida para 
