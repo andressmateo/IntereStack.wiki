@@ -9,5 +9,5 @@ Se uso el Modelo Vista Controlador para la parte de la presentación en la aplic
 
 # Tipo de aplicación
 
-###Aplicación Hibrida
-Se escogio una aplicación hibrida para 
+###Aplicación Híbrida
+Se escogió una aplicación híbrida debido a que se quiere llegar al mayor público posible, pero como el equipo de desarrollo por el momento es pequeño, y no se cuentan con muchos recursos, la mejor opción fue esta.
