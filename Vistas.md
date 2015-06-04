@@ -43,12 +43,13 @@
 # Vista de interacción
 
 * **Diagrama de secuencia 1**
-  ![Inicio de Sesión](http://i.imgur.com/wlbc0Lp.png)
-  [(Click aquí para ver más grande)](http://i.imgur.com/wlbc0Lp.png)
+  ![Inicio de Sesión](http://i.imgur.com/JVP3f2w.png)
+  [(Click aquí para ver más grande)](http://i.imgur.com/JVP3f2w.png)
+El diagrama explica el funcionamiento del proceso de Inicio de Sesión de un usuario 
+de IntereStack ® donde el usuario Interactua con la capa de presentación de la aplicación y hace una petición para el inicio de sesión, luego esto pasa por el controlador de inicio de sesión
 * **Diagrama de secuencia 2**
      ![](http://i.imgur.com/6mInqKl.png?1)
   [(Click aquí para ver más grande)](http://i.imgur.com/6mInqKl.png?1)
-
 # Vista de implementación
 **_Estructura de Directorios_**
 
